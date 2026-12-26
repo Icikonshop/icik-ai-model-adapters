@@ -1,38 +1,52 @@
 # ICIK AI Model Adapters
 
-**Multiple models. One interoperable ecosystem.**
+**Hosted and local AI model interoperability / Interopérabilité des modèles IA distants et locaux**
 
-An Icikonshop Robotics initiative.
+[English](#english) · [Français](#français)
 
-## Vision / Notre vision
+## English
 
-Develop common interfaces for hosted and local AI models to support future ICIK Robot Brain integrations.
+An Icikonshop Robotics initiative supporting future interoperability.
 
-Développer des interfaces communes pour les modèles IA hébergés et locaux, afin de favoriser l'interopérabilité du cerveau numérique ICIK.
+### Planned scope
 
-## Planned scope / Périmètre envisagé
+GPT initially; Claude, Gemini, Mistral and local models are candidates. Common text, multimodal and tool interfaces, synthetic mocks, contract tests and privacy safeguards. Private orchestration, memory, personality, routing and model weights remain separate. Physical safety must remain independent.
 
-- Provider adapters, initially exploring GPT, with Claude, Gemini, Mistral and local models as future candidates.
-- Common capability descriptors for text, multimodal inputs and tool interfaces.
-- Synthetic fixtures, mock providers and contract tests.
-- Error handling, version compatibility and privacy-aware data boundaries.
-- Community contributions respecting provider terms and model licenses.
+### Participation and status
 
-## Architecture boundaries / Périmètre technique
+Propose requirements through [GitHub Issues](https://github.com/Icikonshop/icik-ai-model-adapters/issues). Use synthetic data; do not disclose credentials, personal information or proprietary third-party code. Physical integration requires explicit authorization and independent safety controls.
 
-Public adapter interfaces are distinct from proprietary orchestration, memory, personality, routing policies and private model weights. Physical actions require independent authorization and safety controls.
+Early-stage public presentation. No operational adapter or provider partnership is announced. Licensing remains under review; no open-source license is granted.
+
+## Français
+
+Une initiative d'Icikonshop Robotics pour la future interopérabilité.
+
+### Périmètre envisagé
+
+GPT initialement ; Claude, Gemini, Mistral et modèles locaux sont des pistes. Interfaces communes de texte, multimodalité et outils, simulations fictives, tests de contrats et protection de la confidentialité. L'orchestration privée, la mémoire, la personnalité, le routage et les poids des modèles restent distincts. La sécurité physique doit rester indépendante.
+
+### Participation et statut
+
+Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-ai-model-adapters/issues). Utilisez des données fictives ; ne divulguez ni identifiants, ni données personnelles, ni code propriétaire tiers. L'intégration physique exige une autorisation explicite et des contrôles de sécurité indépendants.
+
+Présentation publique en phase initiale. Aucun adaptateur opérationnel ni partenariat fournisseur n'est annoncé. Les licences restent en étude ; aucune licence open source n'est accordée.
 
 ## Related projects / Projets associés
 
-- [ICIK Robot Brain SDK](https://github.com/Icikonshop/icik-robot-brain-sdk)
-- [ICIK Robot Brain API](https://github.com/Icikonshop/icik-robot-brain-api)
+- [icik-robot-brain-sdk](https://github.com/Icikonshop/icik-robot-brain-sdk)
+- [icik-robot-brain-api](https://github.com/Icikonshop/icik-robot-brain-api)
+- [ICIK Robotics Community](https://github.com/Icikonshop/icik-robotics-community)
 
-## Get involved / Participer
+## Community documents / Documents communautaires
 
-Share adapter requirements through GitHub Issues. Never submit API keys, personal data or unauthorized third-party material.
+- [CONTRIBUTING](https://github.com/Icikonshop/icik-robotics-community/blob/main/CONTRIBUTING.md)
+- [CODE_OF_CONDUCT](https://github.com/Icikonshop/icik-robotics-community/blob/main/CODE_OF_CONDUCT.md)
+- [SECURITY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SECURITY.md)
+- [GOVERNANCE](https://github.com/Icikonshop/icik-robotics-community/blob/main/GOVERNANCE.md)
+- [LICENSING](https://github.com/Icikonshop/icik-robotics-community/blob/main/LICENSING.md)
+- [ROADMAP](https://github.com/Icikonshop/icik-robotics-community/blob/main/ROADMAP.md)
+- [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
+- [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-## Status and licensing / Statut et licence
-
-Early-stage public presentation. No functional adapter, provider partnership or compatibility guarantee is announced. Software licensing remains under review.
-
-© 2026 Icikonshop SASU. All rights reserved.
+© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
