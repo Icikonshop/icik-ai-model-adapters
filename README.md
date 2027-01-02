@@ -1,5 +1,7 @@
 # ICIK AI Model Adapters
 
+![Concept illustration — not a real product or certification](assets/adapters-hero.png)
+
 **Hosted and local AI model interoperability / Interopérabilité des modèles IA distants et locaux**
 
 [English](#english) · [Français](#français)
@@ -32,6 +34,21 @@ Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-
 
 Présentation publique en phase initiale. Aucun adaptateur opérationnel ni partenariat fournisseur n'est annoncé. Les licences restent en étude ; aucune licence open source n'est accordée.
 
+## Prototype / Brouillon v0.1.0
+
+Draft v0.1.0 implements two deterministic fictional adapters with a common request/response contract and predefined scenarios. The wrappers reject arbitrary input and inconsistent responses. No actual AI model, provider integration, generated intelligence, personal data, cloud service or keys are used.
+
+Le brouillon v0.1.0 fournit deux adaptateurs fictifs déterministes avec interface commune et scénarios prédéfinis. L'interface refuse les entrées arbitraires et réponses incohérentes. Aucun modèle réel, fournisseur, intelligence générative, donnée personnelle, service cloud ou identifiant utilisé.
+
+Use an isolated Python environment / Utiliser un environnement Python isolé :
+
+```sh
+python demo.py
+python -m unittest discover -s tests -v
+```
+
+[Local licensing / Licences](LICENSING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
 ## Related projects / Projets associés
 
 - [icik-robot-brain-sdk](https://github.com/Icikonshop/icik-robot-brain-sdk)
@@ -49,4 +66,4 @@ Présentation publique en phase initiale. Aucun adaptateur opérationnel ni part
 - [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
 - [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
+© 2026–2027 Icikonshop SASU. See / Voir [LICENSING.md](LICENSING.md).
